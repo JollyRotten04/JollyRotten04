@@ -1,40 +1,44 @@
-Hi, I'm Vince! 👋
+# Hi, I'm Vince! 👋
 
 Full-Stack Developer focused on building fast, responsive web applications and scalable backend APIs.
 
-🛠️ Tech Stack
+### 🛠️ Tech Stack
 
-* Languages
+**Languages**  
 ![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
 ![Java](https://shields.io)
 ![PHP](https://shields.io)
 ![Python](https://shields.io)
 ![C#](https://shields.io)
 
-* Frontend
-![TypeScript](https://shields.io)
+**Frontend**  
 ![React](https://shields.io)
 ![Next.js](https://shields.io)
 ![Svelte](https://shields.io)
 ![Tailwind CSS](https://shields.io)
 
-* Backend & Databases
+**Backend & Databases**  
 ![Laravel](https://shields.io)
 ![Express.js](https://shields.io)
 ![MySQL](https://shields.io)
 ![PostgreSQL](https://shields.io)
 
-* Tools & Deployment
-![Docker](https://skillicons.dev)
+**Tools & Deployment**  
+![Git](https://shields.io)
+![Docker](https://shields.io)
 
+---
 
-🚀 Featured Projects
+### 🚀 Featured Projects
 
-• Air Handling Unit Direct Digital Console — A direct digital console for Quantum System's air handling unit, for personal portfolio project.
-• Plat Du Jour — A recipe browsing website created as a personal portfolio project.
+* **[Air Handling Unit Direct Digital Console](https://github.com)** — A direct digital console for Quantum System's air handling unit, built as a personal portfolio project.
+* **[Plat Du Jour](https://github.com)** — A recipe browsing website created as a personal portfolio project.
 
-📫 Connect With Me
+---
 
-• Portfolio: vince-bas.vercel.app
-• LinkedIn: https://www.linkedin.com/in/vince-bas/
-• Email: vincebas082024@gmail.com
+### 📫 Connect With Me
+
+[![Portfolio](https://shields.io)](https://vercel.app)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/vince-bas/)
+[![Email](https://shields.io)](mailto:vincebas082024@gmail.com)
