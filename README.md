@@ -1,3 +1,6 @@
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/65b11add-a894-4c01-a822-0659e584cb1c" />
+
+
 # Hi, I'm Vince! 👋
 
 Full-Stack Developer focused on building fast, responsive web applications and scalable backend APIs.
