@@ -1,4 +1,4 @@
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/65b11add-a894-4c01-a822-0659e584cb1c" />
+<img width="2048" height="768" alt="image" src="https://github.com/user-attachments/assets/aa6f72ec-42c8-48e1-a41b-8da0e1de8b5f" />
 
 
 # Hi, I'm Vince! 
