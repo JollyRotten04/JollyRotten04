@@ -52,7 +52,6 @@ Full-Stack Developer focused on building fast, responsive web applications and s
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JollyRotten04&theme=tokyonight&hide_border=true" width="70%" />
 </p>
----
 
 ### Connect With Me
 
