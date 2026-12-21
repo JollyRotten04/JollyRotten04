@@ -38,13 +38,19 @@ Full-Stack Developer focused on building fast, responsive web applications and s
 
 ### 🚀 Featured Projects
 
-* **[Air Handling Unit Direct Digital Console](https://github.com)** — A direct digital console for Quantum System's air handling unit, built as a personal portfolio project.
-* **[Plat Du Jour](https://github.com)** — A recipe browsing website created as a personal portfolio project.
+* **[Air Handling Unit Direct Digital Console]([https://github.com](https://github.com/JollyRotten04/DDCSimulator-BAS))** — A direct digital console for Quantum System's air handling unit, built as a personal portfolio project.
+* **[Plat Du Jour]([https://github.com](https://github.com/JollyRotten04/plat_du_jour))** — A recipe browsing website created as a personal portfolio project.
 
 ---
 
 ### 📫 Connect With Me
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/vince-bas/)
-[![Email](https://shields.io)](mailto:vincebas082024@gmail.com)
+
+### 📫 Connect With Me
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vince-bas/)
+
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vincebas082024@gmail.com)
+
