@@ -35,18 +35,34 @@ Full-Stack Developer focused on building fast, responsive web applications and s
 
 ---
 
-### 🚀 Featured Projects
+### Featured Projects
 
 * **[Air Handling Unit Direct Digital Console]([https://github.com](https://github.com/JollyRotten04/DDCSimulator-BAS))** — A direct digital console for Quantum System's air handling unit, built as a personal portfolio project.
 * **[Plat Du Jour]([https://github.com](https://github.com/JollyRotten04/plat_du_jour))** — A recipe browsing website created as a personal portfolio project.
 
 ---
+### Statistics and Contributions
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=JollyRotten04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=JollyRotten04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    height="165"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=JollyRotten04&layout=compact&theme=tokyonight&hide_border=true"
+    height="165"
+  />
+</p>
 
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=JollyRotten04&theme=tokyonight&hide_border=true"
+    width="70%"
+  />
+</p>
 ---
 
-### 📫 Connect With Me
+### Connect With Me
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vince-bas.vercel.app/)
 
