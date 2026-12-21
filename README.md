@@ -37,14 +37,11 @@ Full-Stack Developer focused on building fast, responsive web applications and s
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=fff)
 
----
-
 ### Featured Projects
 
 * **[Air Handling Unit Direct Digital Console]([https://github.com](https://github.com/JollyRotten04/DDCSimulator-BAS))** — A direct digital console for Quantum System's air handling unit, built as a personal portfolio project.
 * **[Plat Du Jour]([https://github.com](https://github.com/JollyRotten04/plat_du_jour))** — A recipe browsing website created as a personal portfolio project.
 
----
 ### Statistics and Contributions
 
 <p align="center">
