@@ -44,21 +44,12 @@ Full-Stack Developer focused on building fast, responsive web applications and s
 ### Statistics and Contributions
 
 <p align="center">
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=JollyRotten04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    height="165"
-  />
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=JollyRotten04&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
+  <img src="https://github-stats-extended.vercel.app/api?username=JollyRotten04&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JollyRotten04&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=JollyRotten04&theme=tokyonight&hide_border=true"
-    width="70%"
-  />
+  <img src="https://streak-stats.demolab.com?user=JollyRotten04&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 ---
 
